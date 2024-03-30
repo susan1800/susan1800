@@ -26,6 +26,10 @@
 
 ![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
 
+![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
+<h3 align="left">Languages and Tools:</h3>
+
+![](https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,jenkins,java,spring,gradle,php,laravel,js,ts,nodejs,express,nestjs,react,nextjs,vue,tailwind,go,mysql,postgres,redis,kafka,rabbitmq,elasticsearch,grafana,prometheus&perline=20) 
 
 <!--
 ![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
