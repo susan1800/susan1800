@@ -19,6 +19,9 @@
 :point_right:     📫 Connect with me in [linkedin](https://www.linkedin.com/in/susan-timalsina-9a802919a/)
 
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=susan1800&label=Profile%20views&color=0e75b6&style=flat" alt="susan1800" /> </p>
+
+<p align="left"> <a href="https://github.com/susan1800/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=susan1800" alt="nirazanbasnet" /></a> </p>
 # #
 
 ![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
