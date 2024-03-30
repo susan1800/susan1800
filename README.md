@@ -22,14 +22,13 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=susan1800&label=Profile%20views&color=0e75b6&style=flat" alt="susan1800" /> </p>
 
 <p align="left"> <a href="https://github.com/susan1800/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=susan1800" alt="nirazanbasnet" /></a> </p>
-# #
 
-![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
-
-![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
 <h3 align="left">Languages and Tools:</h3>
 
 ![](https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,jenkins,java,spring,gradle,php,laravel,js,ts,nodejs,express,nestjs,react,nextjs,vue,tailwind,go,mysql,postgres,redis,kafka,rabbitmq,elasticsearch,grafana,prometheus&perline=20) 
+
+![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
+
 
 <!--
 ![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
