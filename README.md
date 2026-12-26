@@ -1,33 +1,75 @@
- <h1 align="center">:star_of_david: :om: :star_of_david:<br></h1>
-  <h1 align="center">✋ Hi 🤚 I'm Susan 🖐</h1>
-  <br>
 
-  
-![This is an image](https://images.unsplash.com/photo-1559673629-863b7c622e5d?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDR8fHxlbnwwfHx8fA%3D%3D&w=1000&q=80)
+<h1 align="center">👋 Hi, I'm Susan Timalsina</h1>
 
-#  #
+<h3 align="center">Software Developer | Full-Stack & Mobile Application Developer</h3>
 
+<p align="center">
+  Building scalable web applications, backend systems and cross-platform mobile applications.
+</p>
 
-:point_right:     📫 How to reach me [timalsinasusan14@gmail.com](https://mail.google.com/mail/u/0/#inbox?compose=CllgCJTGmpJLHcsGztgNCRmxQpHQzhSQRRhlbcFnwBcktVkmWcWslKvCzvBrwGdNKQpMLltJLrg)
+<p align="center">
+  <img src="https://images.unsplash.com/photo-1559673629-863b7c622e5d?w=1000&q=80" width="100%" alt="Developer workspace"/>
+</p>
 
-:point_right:     🌱 I’m currently learning Flutter Desktop Application
+<br>
 
-:point_right:      📫Know about Me [susantimalsina14.com.np](http://www.susantimalsina14.com.np)
+- 🔭 Currently working on web and mobile application development.
+- 🌱 Exploring cloud computing, DevOps and scalable software architecture.
+- 👨‍💻 All of my projects are available at [susantimalsina.com.np](https://susantimalsina.com.np)
+- 💬 Ask me about Flutter, Laravel, PHP, Vue.js, REST APIs and backend development.
+- ☁️ Experienced with AWS, Docker, Kubernetes and cloud technologies.
+- 📫 Reach me at **timalsinasusan14@gmail.com**
+- 🌐 Portfolio: [susantimalsina.com.np](https://susantimalsina.com.np)
 
-:point_right:      👨‍💻 All of my projects are available at [susantimalsina14.com.np](http://www.susantimalsina14.com.np/works.php)
+### Connect with me:
 
-:point_right:     📫 Connect with me in [linkedin](https://www.linkedin.com/in/susan-timalsina-9a802919a/)
+<p align="left">
+  <a href="https://github.com/susan1800">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/susan-timalsina-9a802919a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:timalsinasusan14@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://susantimalsina.com.np">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+</p>
 
+### Profile Views:
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=susan1800&label=Profile%20views&color=0e75b6&style=flat" alt="susan1800" /> </p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=susan1800&label=Profile%20views&color=0e75b6&style=flat" alt="susan1800" />
+</p>
 
-<p align="left"> <a href="https://github.com/susan1800/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=susan1800" alt="nirazanbasnet" /></a> </p>
+### GitHub Trophies:
 
-<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=susan1800&theme=algolia&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+  </a>
+</p>
 
-![](https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,jenkins,java,spring,gradle,php,laravel,js,ts,nodejs,express,nestjs,react,nextjs,vue,tailwind,go,mysql,postgres,redis,kafka,rabbitmq,elasticsearch,grafana,prometheus&perline=20) 
+### Languages and Tools:
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,pinia,react,nodejs,html,css,dart,flutter,androidstudio,firebase,mysql,mongodb,postgres,redis,aws,gcp,docker,kubernetes,terraform,jenkins,git,github,linux,postman&perline=10" />
+</p>
 
-<!--
-![This is an image](https://github-readme-stats.vercel.app/api?username=susan1800&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
--->
+### GitHub Statistics:
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=susan1800&show_icons=true&theme=algolia&hide_border=true" alt="GitHub Stats" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susan1800&layout=compact&theme=algolia&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+<p align="center">
+  <i>Always learning, building and exploring new technologies. 🚀</i>
+</p>
